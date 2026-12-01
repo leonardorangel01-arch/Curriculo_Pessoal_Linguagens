@@ -1,0 +1,57 @@
+/* Fonte*/
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #334155;
+    line-height: 1.6;
+}
+
+.curriculo-card {
+    max-width: 820px;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+}
+
+.subtitulo {
+    color: #93c5fd;
+    font-weight: 500;
+    font-size: 1.05rem;
+}
+
+.dados-contato {
+    color: #e2e8f0;
+}
+
+/* Títulos */
+.titulo-secao {
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #0f172a;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+}
+
+.titulo-secao i {
+    color: #2563eb;
+}
+
+/* lateral nos itens */
+.bloco-item {
+    border-left: 3px solid #2563eb;
+}
+
+/* Etiquetas de habilidades */
+.tag-habilidade {
+    background-color: #eff6ff;
+    color: #1d4ed8;
+    border: 1px solid #bfdbfe;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 50px;
+}
